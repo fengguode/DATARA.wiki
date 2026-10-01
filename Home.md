@@ -14,7 +14,7 @@ Where a rule appears in both places, the wiki is the source and the repository m
 
 ## Current product status
 
-As of 1 October 2026, DATARA has **no shipped product and no product code.** The repository contains requirements, contracts, decision records and two repository-tooling scripts. Nothing described here is a released capability, and no analysis service is available.
+As of 1 October 2026, DATARA has **no shipped product and no product code.** The public repository contains requirements, contracts, decision records, design material and repository tooling, and no application source. Nothing described here is a released capability, and no analysis service is available.
 
 This is stated plainly because the [feature illusion rule](Feature-Illusion-Rule) requires it: a reader must never be led to believe a capability exists that does not.
 

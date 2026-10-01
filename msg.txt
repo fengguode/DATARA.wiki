@@ -1,0 +1,31 @@
+Correct an unverifiable count in the feature-illusion rule.
+
+The rule said DATARA has "83 documentation files and two tooling scripts". Both
+numbers were wrong or misleading, and they were wrong inside a rule whose entire
+subject is not overstating capability. That is the worst place for an
+inaccurate figure, because it is the sentence a reader uses to decide whether to
+believe the rest.
+
+"83 documentation files" is reachable only as Markdown plus TOML, which is the
+identity check's own scanned-file count rather than a documentation count, and
+it excludes 8 diagrams, 6 JSON records, a document and an image. "Two tooling
+scripts" was simply false: at the tree this page was written against there is
+exactly one Python file, scripts/check_requirements.py. The count of two is only
+true on an unmerged branch.
+
+Replaced both with a description that is verifiable and does not age: the
+repository holds requirements, contracts, decision records, design material and
+repository tooling, and no application source. The "no shipped product and no
+product code" claim is accurate and is kept, because the reviewer confirmed it
+against all three reviewed heads.
+
+Also state the limit of this page's authority, which no document previously made
+explicit. This page governs the wording of this rule only. It does not govern
+product scope, requirements, contracts, traceability, evidence or process, which
+remain authoritative in the repository, and where a requirement and this page
+appear to conflict the requirement governs and the conflict is a defect here.
+
+Identity: Primary Coordinator — Yi Tang_space-bunny-free-max_OpenCode (AI agent)
+Model-used: model=opencode/space-bunny-free variant=max harness=OpenCode
+Harness: OpenCode
+Agent-run: unavailable (OpenCode runtime)

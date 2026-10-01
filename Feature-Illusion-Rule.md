@@ -2,6 +2,8 @@
 
 **This wiki is the source of truth for the DATARA feature-illusion rule.** The copies in the repository — the Code of Conduct, the customer and contributor landing-page brief, and the project vision — mirror this page. If they disagree, this page governs and the repository copy is the defect.
 
+**The limit of that authority.** This page governs the *wording of this rule* only. It does not govern product scope, requirements, contracts, traceability, evidence or process: those remain authoritative in the [repository](https://github.com/fengguode/DATARA), and no statement here can widen or narrow them. Where a repository requirement and this page appear to conflict, the requirement governs and the conflict is a defect in this page to be raised.
+
 Founder decision, 1 October 2026. Applies to every customer-facing and public statement: landing pages, demos, screenshots, sample output, documentation, issue and discussion text, sales or partner conversations, and anything an agent publishes.
 
 ## The rule
@@ -18,7 +20,7 @@ Two failure modes are prohibited, and they are different:
 
 The cost of this failure is not a disappointed customer. It is that a privacy and provenance product would make an unverifiable claim about data handling — the one category where a customer's trust cannot be repaired by a later correction. A user who believes an analysis was evidence-bound when it was simulated has been misled about exactly the property DATARA exists to provide.
 
-This also makes the rule cheap to follow honestly. DATARA currently has **no shipped product and no product code**: 83 documentation files and two tooling scripts. Saying so is not a weakness in the message. It is the message.
+This also makes the rule cheap to follow honestly. DATARA currently has **no shipped product and no product code**: the public repository holds requirements, contracts, decision records, design material and repository tooling, and nothing else. Saying so is not a weakness in the message. It is the message.
 
 ## Test before publishing
 
