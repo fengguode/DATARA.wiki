@@ -8,7 +8,7 @@ Public, customer-readable documentation for DATARA. Started 1 October 2026.
 | --- | --- |
 | Maintainer | **Product Manager — Yu Wang** |
 | Instruction | Founder, 5 October 2026: the project wiki is part of the team workflow, and the Product Manager maintains it |
-| Repository | [fengguode/DATARA.wiki](https://github.com/fengguode/DATARA.wiki) |
+| Repository | [read the wiki](https://github.com/fengguode/DATARA/wiki) | clone `git clone https://github.com/fengguode/DATARA.wiki.git` |
 | Published branch | `master` (the branch GitHub serves) |
 | Content authority | The [feature illusion rule](Feature-Illusion-Rule) only; see that page for the limits of that authority |
 | Everything else | The [repository](https://github.com/fengguode/DATARA) governs requirements, contracts, traceability, evidence and process |
