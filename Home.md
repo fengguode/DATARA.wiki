@@ -13,7 +13,9 @@ Public, customer-readable documentation for DATARA. Started 1 October 2026.
 | Content authority | The [feature illusion rule](Feature-Illusion-Rule) only; see that page for the limits of that authority |
 | Everything else | The [repository](https://github.com/fengguode/DATARA) governs requirements, contracts, traceability, evidence and process |
 
-The wiki is a **separate git repository** with its own commit history. It is maintained in the same attributed, reviewed way as the main repository: a change here names who wrote it, and a change to the feature-illusion rule is made here first and then mirrored into every repository copy in the same change.
+The wiki is a **separate git repository** with its own commit history, and a change here names who wrote it.
+
+**There is currently no independent review of a wiki change.** The main repository has a review gate; this repository does not, because it has no pull-request path and nothing enforces one. A change to the feature-illusion rule is still made here first and then mirrored into every repository copy, and that mirroring is the only check that exists. Do not read this page as describing a review process: there is not one.
 
 Because it is separate, it can drift silently. The drift check below is what catches that.
 
@@ -37,7 +39,9 @@ found by re-reading the page; both were found by counting against the actual tre
 
 This wiki holds rules that must be readable by customers and the public, without requiring them to read engineering documents. The repository at [fengguode/DATARA](https://github.com/fengguode/DATARA) remains authoritative for requirements, contracts, traceability, evidence and process.
 
-Where a rule appears in both places, the wiki is the source and the repository mirrors it. If they disagree, the wiki governs and the repository copy is the defect to fix.
+Where the feature-illusion rule appears in both places, the wiki is the source and the repository mirrors it. If they disagree, **the wiki governs the wording of that rule** and the repository copy is the defect to fix.
+
+That precedence is **narrow and does not travel**. The wiki does not govern product scope, requirements, contracts, traceability, evidence or process. Where a requirement and a wiki page appear to conflict, **the requirement governs and the page is the defect**. See [the rule page](Feature-Illusion-Rule) for that limit.
 
 ## Current product status
 
@@ -45,9 +49,13 @@ Where a rule appears in both places, the wiki is the source and the repository m
 
 **There is no shipped product, no released capability, and no available analysis service.** Nothing described in this wiki is a working product you can use.
 
-**There is also substantial unreleased code.** `main` carries a `datara/` package of roughly two dozen modules and a test suite of comparable size. That code is in progress: it is merged into the repository but is **not** released, **not** verified as a system, **not** accepted, and not deployed anywhere.
+**There is also substantial unreleased code.** `main` carries a `datara/` package and a test suite. That code is in progress: it is merged into the repository but is **not** released, **not** verified as a system, **not** accepted, and not deployed anywhere. For the inventory, read the repository.
 
-Both halves matter, and the second was previously stated wrongly. An earlier version of this page said DATARA had "no product code" and that the repository contained "no application source". That was false when written and had already been corrected once for an unverifiable count before drifting again. The correction is recorded here rather than made silently.
+Both halves matter, and the second was previously stated wrongly. An earlier version of this page said DATARA had "no product code" and that the repository contained "no application source".
+
+**That sentence was accurate when it was written on 1 October 2026 and became false on 2 October 2026**, when product code first landed on `main`. It was not a false statement; it was a **true statement with no expiry**, on a page with nothing to force re-verification. That is the root cause worth naming, because it is what a drift guard has to attack — not the author who wrote it.
+
+A first attempt at this correction said the claim had been "false when written". **That was itself inaccurate**, and it is recorded here rather than quietly fixed: on a project about provenance, misstating the provenance of a claim is worse than the claim having drifted.
 
 **Why the wording avoids counts.** File and module counts change with every commit, so any such number in a customer-facing page becomes false without anyone editing it. This page therefore states the *status* and points to the repository for the inventory.
 

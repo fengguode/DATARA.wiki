@@ -20,7 +20,9 @@ Two failure modes are prohibited, and they are different:
 
 The cost of this failure is not a disappointed customer. It is that a privacy and provenance product would make an unverifiable claim about data handling — the one category where a customer's trust cannot be repaired by a later correction. A user who believes an analysis was evidence-bound when it was simulated has been misled about exactly the property DATARA exists to provide.
 
-This also makes the rule cheap to follow honestly. DATARA has **no shipped product and no released capability**, and none of the code in its repository is available to a customer to use. It also carries substantial unreleased code, so the honest phrasing has to be about *status* rather than about absence of code: an earlier version of this sentence here said "no product code", which was false when written. Saying "nothing here is released, and nothing here has been verified as a working system" is not a weakness in the message. It is the message.
+*(Repository-state claims on this page verified 5 October 2026 against `origin/main` at `9a1693b`: no git tags, no deploy manifest, no packaging file, and nothing installed or reachable by a customer.)*
+
+This also makes the rule cheap to follow honestly. DATARA has **no shipped product and no released capability**, and none of the code in its repository is available to a customer to use. It also carries substantial unreleased code, so the honest phrasing has to be about *status* rather than about absence of code. An earlier version of this sentence said "no product code"; that was **accurate on 1 October 2026 and became false on 2 October 2026**, when product code first landed on `main`. It was a true sentence with no expiry, which is the failure this page exists to prevent. Saying "nothing here is released, and nothing here has been verified as a working system" is not a weakness in the message. It is the message.
 
 ## Test before publishing
 
