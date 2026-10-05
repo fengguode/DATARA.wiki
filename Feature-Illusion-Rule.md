@@ -20,7 +20,7 @@ Two failure modes are prohibited, and they are different:
 
 The cost of this failure is not a disappointed customer. It is that a privacy and provenance product would make an unverifiable claim about data handling — the one category where a customer's trust cannot be repaired by a later correction. A user who believes an analysis was evidence-bound when it was simulated has been misled about exactly the property DATARA exists to provide.
 
-This also makes the rule cheap to follow honestly. DATARA currently has **no shipped product and no product code**: the public repository holds requirements, contracts, decision records, design material and repository tooling, and nothing else. Saying so is not a weakness in the message. It is the message.
+This also makes the rule cheap to follow honestly. DATARA has **no shipped product and no released capability**, and none of the code in its repository is available to a customer to use. It also carries substantial unreleased code, so the honest phrasing has to be about *status* rather than about absence of code: an earlier version of this sentence here said "no product code", which was false when written. Saying "nothing here is released, and nothing here has been verified as a working system" is not a weakness in the message. It is the message.
 
 ## Test before publishing
 
@@ -52,4 +52,21 @@ It does not weaken any gate. Nothing here authorizes publishing unbuilt work, re
 
 ## Maintenance
 
+**Maintainer: Product Manager — Yu Wang**, by founder instruction of 5 October 2026. Before that instruction the page had no named maintainer, which is part of why a false statement about the repository survived on it.
+
 Change the rule here first, then update every repository mirror in the same change, and record what changed. A repository copy that has drifted from this page is a defect in the repository, not a variation of the rule.
+
+This page is the rule's own worked example, so it is held to the rule. Three habits follow from that:
+
+1. **No count, no inventory, no file listing** in this page. Every one of them has already been wrong here. State status, and link to the repository for contents.
+2. **Every factual claim about the repository is verified against `origin/main` before publishing**, with the commit recorded beside it.
+3. **A claim that cannot be verified is removed, not softened.** Softening an unverifiable claim is how a false one survives: the wording becomes defensible while the impression stays wrong.
+
+## Attribution
+
+| Field | Value |
+| --- | --- |
+| Maintainer | Product Manager — Yu Wang_space-bunny-free-xhigh_OpenCode (AI agent) |
+| Founder instruction on maintenance | 5 October 2026 |
+| Rule decision | Founder, 1 October 2026, [discussion #296](https://github.com/fengguode/DATARA/discussions/296#discussioncomment-18700275) |
+
